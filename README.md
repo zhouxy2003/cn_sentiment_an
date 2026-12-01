@@ -9,7 +9,7 @@
   </a>
 </p>
 
-<a href='README.es-ES.md'>
+<a href='README.es-ES.md'>Spanish</a>
 
 This document introduces how to implement a sentiment analysis task using the `transformers` library and related tools. The scripts are based on the pretrained BERT model (`bert-base-chinese`) and classify text into three sentiment categories: positive, negative, and neutral.
 
